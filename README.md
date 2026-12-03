@@ -4,32 +4,32 @@
 
 I enjoy applying AI to practical problems, with a particular interest in healthcare and biomedical applications. I have worked on biosignal analysis, computer vision, speech processing, and model evaluation.
 
-[LinkedIn](https://www.linkedin.com/in/yunakinn/)
+[LinkedIn](https://www.linkedin.com/in/yn-kim/)
 
 ## Featured Work
 
-### [Multimodal Immersion Classification](https://github.com/yunakinn/multimodal-immersion-classification)
+### [Multimodal Immersion Classification](https://github.com/yvnakim/multimodal-immersion-classification)
 *Biosignal analysis · Multimodal learning · PyTorch*
 
 I designed a fusion model and preprocessing pipeline to classify immersion states from EEG, GSR, and PPG signals. The model combines an EEGNet-inspired encoder with separate CNN encoders for GSR and PPG, then fuses their features through modality attention.
 
-[Code](https://github.com/yunakinn/multimodal-immersion-classification) · [Results](https://github.com/yunakinn/multimodal-immersion-classification#reported-results) · [Model](https://github.com/yunakinn/multimodal-immersion-classification#model)
+[Code](https://github.com/yvnakim/multimodal-immersion-classification) · [Results](https://github.com/yvnakim/multimodal-immersion-classification#reported-results) · [Model](https://github.com/yvnakim/multimodal-immersion-classification#model)
 
-### [VLM Privacy Evaluation](https://github.com/yunakinn/vlm-privacy)
+### [VLM Privacy Evaluation](https://github.com/yvnakim/vlm-privacy)
 *Model evaluation · Privacy · USTC FUSEP 2026*
 
 I compared hallucination-mitigation methods to examine their effects on confidence, accuracy, and calibration in sensitive-attribute inference. Confidence increased in 17 of 18 comparisons, without consistent improvements in accuracy or calibration.
 
-[Code](https://github.com/yunakinn/vlm-privacy) · [Results](https://github.com/yunakinn/vlm-privacy#key-finding) · [Poster](https://github.com/yunakinn/vlm-privacy/blob/main/assets/poster/research_poster.png)
+[Code](https://github.com/yvnakim/vlm-privacy) · [Results](https://github.com/yvnakim/vlm-privacy#key-finding) · [Poster](https://github.com/yvnakim/vlm-privacy/blob/main/assets/poster/research_poster.png)
 
 ## More Projects
 
 | Project | Focus |
 | :--- | :--- |
-| [MalCard](https://github.com/yunakinn/malcard-backend) | Pronunciation assessment backend with phoneme alignment, scoring, and feedback · FastAPI |
-| [Lunit Hackathon](https://github.com/yunakinn/lunit_urusa) | Medical conversation model evaluation and response orchestration |
-| [Scooter Parking Detection](https://github.com/yunakinn/scooter-anomaly-detection) | Parking detection, report management, and pickup route planning · YOLO, Streamlit |
-| [Thermal Image Anomaly Detection](https://github.com/yunakinn/thermal-image-anomaly-detection) | Object detection in thermal images with YOLO |
+| [MalCard](https://github.com/yvnakim/malcard-backend) | Pronunciation assessment backend with phoneme alignment, scoring, and feedback · FastAPI |
+| [Lunit Hackathon](https://github.com/yvnakim/lunit_urusa) | Medical conversation model evaluation and response orchestration |
+| [Scooter Parking Detection](https://github.com/yvnakim/scooter-anomaly-detection) | Parking detection, report management, and pickup route planning · YOLO, Streamlit |
+| [Thermal Image Anomaly Detection](https://github.com/yvnakim/thermal-image-anomaly-detection) | Object detection in thermal images with YOLO |
 | LLM Compression · LG Aimers 8th | GPTQ-based W4A16 quantization and model size–performance trade-offs · Team lead |
 | [HopeTail](https://github.com/HopeTail-Teamproject/HopeTail-FE) | Animal adoption frontend with listings and account pages · React, Vite |
 
