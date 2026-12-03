@@ -4,7 +4,7 @@
 
 I enjoy applying AI to practical problems, with a particular interest in healthcare and biomedical applications. I have worked on biosignal analysis, computer vision, speech processing, and model evaluation.
 
-[LinkedIn](https://www.linkedin.com/in/yn-kim/)
+[Email](mailto:yn-kim@outlook.com) · [LinkedIn](https://www.linkedin.com/in/yn-kim/)
 
 ## Featured Work
 
